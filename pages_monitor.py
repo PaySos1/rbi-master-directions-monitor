@@ -90,7 +90,7 @@ def create_issue(title, body):
         return
     r = requests.post("https://api.github.com/repos/%s/issues" % repo,
                       headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"},
-                      json={"title": title, "body": body[:60000]}, timeout=60)
+                                            json={"title": title, "body": ("@PaySos1\n\n" + body)[:60000]}, timeout=60)
     if r.status_code != 201:
         print("Issue creation failed:", r.status_code, r.text[:300])
         sys.exit(1)
