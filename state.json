@@ -1,0 +1,2997 @@
+{
+ "items": {
+  "https://rbi.org.in/notifications/digital-payments-e-mandate-framework-2026-13374": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-04-21",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/396MDD002E435ECA145509929FC3ACBCFD0E9.PDF",
+   "sha": "",
+   "size": "242KB",
+   "title": "Digital Payments – E-mandate Framework, 2026"
+  },
+  "https://rbi.org.in/notifications/master-direction-counterfeit-notes-detection-reporting-and-monitoring-updated-september-01-2026-13361": {
+   "cat": "Currency Management",
+   "date": "2026-04-01",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD39472AB49ECE87F40868FBB8F0714E1627F.PDF",
+   "sha": "",
+   "size": "630KB",
+   "title": "Master Direction on Counterfeit Notes – Detection, Reporting and Monitoring (Updated as on September 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-facility-exchange-notes-and-coins-updated-october-16-2026-13362": {
+   "cat": "Currency Management",
+   "date": "2026-04-01",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/395MDDCEE303B29F7409B867FAAEC10242C4A.PDF",
+   "sha": "",
+   "size": "511KB",
+   "title": "Master Direction – Facility for Exchange of Notes and Coins (Updated as on October 16, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-foreign-exchange-management-hedging-commodity-price-risk-and-freight-risk-overseas-markets-directions-2022-updated-april-15-2024-12427": {
+   "cat": "Financial Markets",
+   "date": "2022-12-12",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/94MDHEDGIN0DE447B3472143D6B3237D5F605E2ADB.PDF",
+   "sha": "",
+   "size": "353KB",
+   "title": "Master Direction – Foreign Exchange Management (Hedging of Commodity Price Risk and Freight Risk in Overseas Markets) Directions, 2022 (Updated as on April 15, 2024)"
+  },
+  "https://rbi.org.in/notifications/master-direction-incentives-currency-distribution-and-exchange-and-penalties-penal-provisions-bank-branches-and-currency-chests-deficiency-rendering-customer-service-and-reporting-transactions-balances-updated-27-2026-13360": {
+   "cat": "Currency Management",
+   "date": "2026-04-01",
+   "pdf": "https://media.rbi.org.in/notifications/2027-01/clean-copy-md-on-incentives-for-cdes-and-penalties_penal-provisions-for-bank-branches_31-12-2026.pdf",
+   "sha": "",
+   "size": "500KB",
+   "title": "Master Direction on Incentives for Currency Distribution and Exchange and Penalties / Penal Provisions for Bank Branches and Currency Chests for Deficiency in Rendering Customer Service and Reporting of Transactions / Balances (Updated as on May 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-lending-micro-small-medium-enterprises-msme-sector-updated-february-09-2026-11060": {
+   "cat": "Financial Inclusion and Development",
+   "date": "2017-07-24",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/56MD24072017E50D0ED63F9B4414AA756FF0FC72FB66.PDF",
+   "sha": "",
+   "size": "429KB",
+   "title": "Master Direction - Lending to Micro, Small & Medium Enterprises (MSME) Sector (Updated as on February 09, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-note-sorting-machines-13723": {
+   "cat": "Currency Management",
+   "date": "2026-10-02",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/473MDD1229693F0604B6D996B1DF75C81E466.PDF",
+   "sha": "",
+   "size": "262KB",
+   "title": "Master Direction on Note Sorting Machines"
+  },
+  "https://rbi.org.in/notifications/master-direction-operational-guidelines-primary-dealers-updated-november-22-2018-10476": {
+   "cat": "Debt Management",
+   "date": "2016-07-01",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/29MD8B47C911ECA14450AACBAEF6D7981EF8.PDF",
+   "sha": "",
+   "size": "669KB",
+   "title": "Master Direction – Operational Guidelines for Primary Dealers (Updated as on November 22, 2018)"
+  },
+  "https://rbi.org.in/notifications/master-direction-regulation-payment-aggregator-pa-updated-november-11-2026-12896": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2025-09-15",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/141MD7D7F25DEBF1F48449E20D685E4B014E5.PDF",
+   "sha": "",
+   "size": "436KB",
+   "title": "Master Direction on Regulation of Payment Aggregator (PA) (Updated as on November 11, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-access-criteria-nds-om-directions-2025-updated-april-27-2026-13376": {
+   "cat": "Financial Markets",
+   "date": "2025-02-07",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD12777A587A04E134163B2F6F574B44F9F1C.PDF",
+   "sha": "",
+   "size": "251KB",
+   "title": "Master Direction - Reserve Bank of India (Access Criteria for NDS-OM) Directions, 2025 (Updated as on April 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-bharat-bill-payment-system-directions-2024-12616": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2024-02-29",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/111MDONBBPS87BA4103916D4B21AE117F1443020ADB.PDF",
+   "sha": "",
+   "size": "361KB",
+   "title": "Master Direction – Reserve Bank of India (Bharat Bill Payment System) Directions, 2024"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-call-notice-and-term-money-markets-directions-2021-updated-june-08-2023-12061": {
+   "cat": "Financial Markets",
+   "date": "2021-04-01",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/78CALL95561D4E6ED4441EAE8AB0763E9B5DAE.PDF",
+   "sha": "",
+   "size": "250KB",
+   "title": "Master Direction - Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021 (Updated as on June 08, 2023)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-certificate-deposit-directions-2021-12108": {
+   "cat": "Financial Markets",
+   "date": "2021-06-04",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT5080C62E3929DE4D70AABB8136B7B5F647.PDF",
+   "sha": "",
+   "size": "268KB",
+   "title": "Master Direction – Reserve Bank of India (Certificate of Deposit) Directions, 2021"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-commercial-paper-and-non-convertible-debentures-original-or-initial-maturity-upto-one-year-directions-2024-12592": {
+   "cat": "Financial Markets",
+   "date": "2024-01-03",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/109MDCPNCD797F42D139D741169EB58E637B243FF6.PDF",
+   "sha": "",
+   "size": "362KB",
+   "title": "Master Direction – Reserve Bank of India (Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year) Directions, 2024"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-credit-derivatives-directions-2026-updated-september-22-2026-13552": {
+   "cat": "Financial Markets",
+   "date": "2026-06-25",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/407MD23637C77AC6742318BC8906ED8B98BEC.PDF",
+   "sha": "",
+   "size": "290KB",
+   "title": "Master Direction – Reserve Bank of India (Credit Derivatives) Directions, 2026 (Updated as on September 22, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-electronic-trading-platforms-directions-2025-12870": {
+   "cat": "Financial Markets",
+   "date": "2025-06-16",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/137MDEF04E0A142F948C58A9503C136E565AF.PDF",
+   "sha": "",
+   "size": "422KB",
+   "title": "Master Direction – Reserve Bank of India (Electronic Trading Platforms) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-internal-ombudsman-regulated-entities-directions-2023-12586": {
+   "cat": "Consumer Education and Protection",
+   "date": "2023-12-29",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4.PDF",
+   "sha": "",
+   "size": "378KB",
+   "title": "Master Direction - Reserve Bank of India (Internal Ombudsman for Regulated Entities) Directions, 2023"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-margining-non-centrally-cleared-otc-derivatives-directions-2024-updated-february-21-2025-12682": {
+   "cat": "Financial Markets",
+   "date": "2024-05-08",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/117MDRBIOTCDERIVATIVES20245DEA695183554A20B155CE65F58944DD.PDF",
+   "sha": "",
+   "size": "574KB",
+   "title": "Master Direction – Reserve Bank of India (Margining for Non-Centrally Cleared OTC Derivatives) Directions, 2024 (Updated as on February 21, 2025)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-market-makers-otc-derivatives-directions-2021-updated-february-21-2025-12163": {
+   "cat": "Financial Markets",
+   "date": "2021-09-16",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/84MD8DAD7C4F379B4875AC9C2D398646B42D.PDF",
+   "sha": "",
+   "size": "259KB",
+   "title": "Master Direction – Reserve Bank of India (Market-makers in OTC Derivatives) Directions, 2021 (Updated as on February 21, 2025)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-non-resident-investment-debt-instruments-directions-2025-updated-june-05-2026-12765": {
+   "cat": "Financial Markets",
+   "date": "2025-01-07",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD126B9CF2E0CABD14471955E50A54D8291F2.PDF",
+   "sha": "",
+   "size": "541KB",
+   "title": "Master Direction - Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2025 (Updated as on June 05, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-relief-measures-banks-areas-affected-natural-calamities-directions-2017-11037": {
+   "cat": "Financial Inclusion and Development",
+   "date": "2017-07-05",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/55MD0A0C769D62074BCEAEC6F40FD8356870.PDF",
+   "sha": "",
+   "size": "136KB",
+   "title": "Master Direction – Reserve Bank of India (Relief Measures by banks in areas affected by Natural Calamities) Directions 2017"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-repurchase-transactions-repo-directions-2025-12920": {
+   "cat": "Financial Markets",
+   "date": "2025-11-11",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/142MD1111202598527CBD7B6D4BFC9792D568AD07F27D.PDF",
+   "sha": "",
+   "size": "185KB",
+   "title": "Master Direction – Reserve Bank of India (Repurchase Transactions (Repo)) Directions, 2025 (Updated as on December 21, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-rupee-interest-rate-derivatives-directions-2025-updated-september-22-2026-13214": {
+   "cat": "Financial Markets",
+   "date": "2025-12-08",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/281MD4079EF84173847849A50F7A00FB229F5.PDF",
+   "sha": "",
+   "size": "364KB",
+   "title": "Master Direction – Reserve Bank of India (Rupee Interest Rate Derivatives) Directions, 2025 (Updated as on September 22, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-direction-reserve-bank-india-unique-identifiers-financial-markets-directions-2026-13343": {
+   "cat": "Financial Markets",
+   "date": "2026-03-27",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/392MD270320266188FCF9FF0D4C51913E2DD577796EA4.PDF",
+   "sha": "",
+   "size": "279KB",
+   "title": "Master Direction - Reserve Bank of India (Unique Identifiers in Financial Markets) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/master-direction-risk-management-and-inter-bank-dealings-updated-december-03-2026-10485": {
+   "cat": "Financial Markets",
+   "date": "2016-07-05",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD3191FD1C01B7704FB9B24E7073F651AB51.PDF",
+   "sha": "",
+   "size": "566KB",
+   "title": "Master Direction - Risk Management and Inter-Bank Dealings (Updated as on December 03, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-directions-authorisation-operate-payment-system-13502": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-06-15",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/401MDDAB7489361B4431DB9A075997E990529.PDF",
+   "sha": "",
+   "size": "329KB",
+   "title": "Master Directions on Authorisation to operate a Payment System"
+  },
+  "https://rbi.org.in/notifications/master-directions-cyber-resilience-and-digital-payment-security-controls-non-bank-payment-system-operators-13751": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-11-05",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF",
+   "sha": "",
+   "size": "374KB",
+   "title": "Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators"
+  },
+  "https://rbi.org.in/notifications/master-directions-prepaid-payment-instruments-ppis-updated-september-30-2026-12156": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2021-08-27",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/82MDPPIS2708202181CF0A6FCD1B47B88CAE8E92A228B160.PDF",
+   "sha": "",
+   "size": "678KB",
+   "title": "Master Directions on Prepaid Payment Instruments (PPIs) (Updated as on September 30, 2026)"
+  },
+  "https://rbi.org.in/notifications/master-directions-priority-sector-lending-psl-targets-and-classification-dated-september-04-2020-superseded-master-directions-reserve-bank-india-priority-sector-lending-targets-and-classification-directions-2025-11959": {
+   "cat": "Financial Inclusion and Development",
+   "date": "2020-09-04",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MDPSL803EE903174E4C85AFA14C335A5B0909.PDF",
+   "sha": "",
+   "size": "1.5MB",
+   "title": "Master Directions – Priority Sector Lending (PSL) – Targets and Classification dated September 04, 2020 [ superseded by Master Directions - Reserve Bank of India (Priority Sector Lending – Targets and Classification) Directions, 2025 ]"
+  },
+  "https://rbi.org.in/notifications/master-directions-reliefsavings-bonds-11322": {
+   "cat": "Debt Management",
+   "date": "2018-07-03",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/61MD0825F724310142CBB351B33F9C3F80FA.PDF",
+   "sha": "",
+   "size": "256KB",
+   "title": "Master Directions on Relief/Savings Bonds"
+  },
+  "https://rbi.org.in/notifications/master-directions-reserve-bank-india-priority-sector-lending-targets-and-classification-directions-2025-updated-september-11-2026-12799": {
+   "cat": "Financial Inclusion and Development",
+   "date": "2025-03-24",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/128MD66C4DDCB167C4DC9A5BD913570CB3D47.PDF",
+   "sha": "",
+   "size": "817KB",
+   "title": "Master Directions - Reserve Bank of India (Priority Sector Lending – Targets and Classification) Directions, 2025 (Updated as on September 11, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-asset-liability-management-directions-2025-12974": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/330MD8EE03EACE9C840B78782487A56262606.PDF",
+   "sha": "",
+   "size": "563KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Asset Liability Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-september-22-2026-12975": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/329MDB471ED6596B74577A0D9BC3296ECC859.PDF",
+   "sha": "",
+   "size": "519KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on September 22, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-concentration-risk-management-directions-2025-12978": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/326MD7CB162D66FB043AFA384B6ED63EFA5D7.PDF",
+   "sha": "",
+   "size": "564KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Concentration Risk Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-credit-facilities-directions-2025-updated-october-1-2026-12981": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/323MDC03F7527B77E43B586042F9F3104C2B7.PDF",
+   "sha": "",
+   "size": "485KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Credit Facilities) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-credit-information-reporting-directions-2025-updated-july-01-2026-12980": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/324MD7A26BF797952433E8A8D59AA98A79999.PDF",
+   "sha": "",
+   "size": "890KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-credit-risk-management-directions-2025-updated-july-01-2026-12979": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/325MD9D1E9340756A42F183443F73A0B46998.PDF",
+   "sha": "",
+   "size": "348KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Credit Risk Management) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-cybersecurity-technology-risk-resilience-and-assurance-framework-directions-2026-13597": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/456MDC4C94C45185348009970C11F344F27C4.PDF",
+   "sha": "",
+   "size": "516KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-financial-statements-presentation-and-disclosures-directions-2025-updated-april-1-2026-12970": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/334MDBA729BB698594DF88D0C0F8AD14D6051.PDF",
+   "sha": "",
+   "size": "743KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on April 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-fraud-risk-management-directions-2026-13596": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/457MDAC203EBBDF604A81958E02BB2C4BB1B1.PDF",
+   "sha": "",
+   "size": "1.1MB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-income-recognition-asset-classification-and-provisioning-directions-2025-updated-october-01-2026-12973": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/331MD8F94924174D045A9A61DB7472C935BBB.PDF",
+   "sha": "",
+   "size": "448KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-know-your-customer-directions-2025-updated-december-29-2025-12969": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/335MDB36143CAC69041858F40094B961AD8D1.PDF",
+   "sha": "",
+   "size": "676KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Know Your Customer) Directions, 2025 (Updated as on December 29, 2025)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-managing-risks-outsourcing-directions-2025-12967": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/337MD82046EB95DF047E7B6D4977E1D1B344E.PDF",
+   "sha": "",
+   "size": "342KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-miscellaneous-directions-2025-12966": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/338MD82DA791B78C840DA9CE556AD2F6A099E.PDF",
+   "sha": "",
+   "size": "262KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Miscellaneous) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-miscellaneous-supervisory-directions-2026-13594": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/459MD246DBC64D787490CA734181844D21432.PDF",
+   "sha": "",
+   "size": "485KB",
+   "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Supervisory Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-prudential-norms-capital-adequacy-directions-2025-updated-october-07-2026-12983": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/321MDD26060BC94C943C8B5907F5E328E0F1B.PDF",
+   "sha": "",
+   "size": "2.2MB",
+   "title": "Reserve Bank of India (All India Financial Institutions - Prudential Norms on Capital Adequacy) Directions, 2025 (Updated as on October 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-resolution-stressed-assets-directions-2025-updated-october-1-2026-12972": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/332MD172466A0BC46438DB5E53C03F90E5D97.PDF",
+   "sha": "",
+   "size": "630KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Resolution of Stressed Assets) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-resource-raising-norms-directions-2025-12982": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/322MD52B038D169F34D5C9851D5F02E1C7044.PDF",
+   "sha": "",
+   "size": "291KB",
+   "title": "Reserve Bank of India (All India Financial Institutions– Resource Raising Norms) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-responsible-business-conduct-directions-2025-updated-july-1-2026-12968": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/336MDE82A669C159C41D09B212DDF2908364A.PDF",
+   "sha": "",
+   "size": "288KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Responsible Business Conduct) Directions, 2025 (Updated as on July 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-securitisation-transactions-directions-2025-12976": {
+   "cat": "Commercial Banking, Monetary Policy",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/328MDCA89E7AD35574A5E8A94F83F329293A2.PDF",
+   "sha": "",
+   "size": "442KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Securitisation Transactions) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-supervisory-returns-directions-2026-13595": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/458MD364EFCA1964B4A9D88DBC6F0D774C920.PDF",
+   "sha": "",
+   "size": "718KB",
+   "title": "Reserve Bank of India (All India Financial Institutions - Supervisory Returns) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-transfer-and-distribution-credit-risk-directions-2025-12977": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/327MD7EA8E880A8D64D06B8AE74D8EDF60F17.PDF",
+   "sha": "",
+   "size": "504KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Transfer and Distribution of Credit Risk) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-treatment-wilful-defaulters-and-large-defaulters-directions-2025-12971": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/333MD5058C30FAE2B4BF7A6FA46FBF5BA1860.PDF",
+   "sha": "",
+   "size": "464KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-all-india-financial-institutions-undertaking-financial-services-directions-2025-updated-october-05-2026-12984": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/320MDC5714911D38A471980DD2D5D9DB3AECD.PDF",
+   "sha": "",
+   "size": "357KB",
+   "title": "Reserve Bank of India (All India Financial Institutions – Undertaking of Financial Services) Directions, 2025 (Updated as on December 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-asset-reconstruction-companies-credit-information-reporting-directions-2025-updated-july-01-2026-12929": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/375MD4501F9CAB74942A5862702FA20D4F275.PDF",
+   "sha": "",
+   "size": "826KB",
+   "title": "Reserve Bank of India (Asset Reconstruction Companies – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-asset-reconstruction-companies-directions-2025-updated-march-10-2026-12930": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/374MD5EB12B213C134165BBC19F6F9B01434A.PDF",
+   "sha": "",
+   "size": "719KB",
+   "title": "Reserve Bank of India (Asset Reconstruction Companies) Directions, 2025 (Updated as on March 10, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-asset-reconstruction-companies-know-your-customer-directions-2025-updated-december-29-2025-12927": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/377MDC2C0B12BF5FA4716B1186CBAFBAEE6DC.PDF",
+   "sha": "",
+   "size": "565KB",
+   "title": "Reserve Bank of India (Asset Reconstruction Companies – Know Your Customer) Directions, 2025 (Updated as on December 29, 2025)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-asset-reconstruction-companies-supervisory-returns-directions-2026-13584": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/469MDD14C26A537384DFA85C27DFF81A91765.PDF",
+   "sha": "",
+   "size": "614KB",
+   "title": "Reserve Bank of India (Asset Reconstruction Companies - Supervisory Returns) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-asset-reconstruction-companies-treatment-wilful-defaulters-and-large-defaulters-directions-2025-12928": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/376MD90C9663D1BA3430989254B93FFC0C975.PDF",
+   "sha": "",
+   "size": "398KB",
+   "title": "Reserve Bank of India (Asset Reconstruction Companies – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-authentication-mechanisms-digital-payment-transactions-directions-2025-12898": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2025-09-25",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT79258FF36ECA8F4886B3B01F55D166C2B2.PDF",
+   "sha": "",
+   "size": "265KB",
+   "title": "Reserve Bank of India (Authentication mechanisms for digital payment transactions) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-call-notice-and-term-money-markets-directions-2026-13769": {
+   "cat": "Financial Markets",
+   "date": "2026-11-30",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/480MD2CA163844BCE48D289AAA0874E148BB3.PDF",
+   "sha": "",
+   "size": "350KB",
+   "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-cash-withdrawal-transactions-through-automated-teller-machines-and-point-sale-terminals-directions-2026-13761": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-11-27",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD478B97A8B21B85D417E96D2FA9EDC2A2A8E.PDF",
+   "sha": "",
+   "size": "310KB",
+   "title": "Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-acquisition-and-holding-shares-or-voting-rights-directions-2025-updated-october-1-2026-13166": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/145MD.PDF",
+   "sha": "",
+   "size": "400KB",
+   "title": "Reserve Bank of India (Commercial Banks – Acquisition and Holding of Shares or Voting Rights) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-asset-classification-provisioning-and-income-recognition-directions-2026-13400": {
+   "cat": "Commercial Banking",
+   "date": "2026-04-27",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD39857992A3DBE7946619F0F76DF81E472CF.PDF",
+   "sha": "",
+   "size": "871KB",
+   "title": "Reserve Bank of India (Commercial Banks - Asset Classification, Provisioning and Income Recognition) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-asset-liability-management-directions-2025-13147": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/163MD.PDF",
+   "sha": "",
+   "size": "1.8MB",
+   "title": "Reserve Bank of India (Commercial Banks – Asset Liability Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-branch-authorisation-directions-2025-updated-october-01-2026-13164": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/147MD.PDF",
+   "sha": "",
+   "size": "623KB",
+   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-capital-charge-credit-risk-standardised-approach-directions-2026-effective-april-1-2027-13399": {
+   "cat": "Commercial Banking",
+   "date": "2026-04-27",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/397MD7DCC951F9F014A738C60E0FBC1A73D70.PDF",
+   "sha": "",
+   "size": "871KB",
+   "title": "Reserve Bank of India (Commercial Banks - Capital Charge for Credit Risk – Standardised Approach) Directions, 2026 (Effective from April 1, 2027)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-cash-reserve-ratio-and-statutory-liquidity-ratio-directions-2025-updated-november-27-2026-13160": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/150MD.PDF",
+   "sha": "",
+   "size": "588KB",
+   "title": "Reserve Bank of India (Commercial Banks – Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-october-01-2026-13148": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/162MD.PDF",
+   "sha": "",
+   "size": "833KB",
+   "title": "Reserve Bank of India (Commercial Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-climate-finance-and-management-climate-change-risks-directions-2025-updated-october-01-2026-13138": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/172MD.PDF",
+   "sha": "",
+   "size": "317KB",
+   "title": "Reserve Bank of India (Commercial Banks - Climate Finance and Management of Climate Change Risks) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-compliance-function-directions-2026-13645": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/408MD83CAFF1305FB4180A6C3B4E68C88ED09.PDF",
+   "sha": "",
+   "size": "970KB",
+   "title": "Reserve Bank of India (Commercial Banks - Compliance Function) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-concentration-risk-management-directions-2025-updated-october-01-2026-13152": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/158MD.PDF",
+   "sha": "",
+   "size": "754KB",
+   "title": "Reserve Bank of India (Commercial Banks - Concentration Risk Management) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-concurrent-audit-directions-2026-updated-october-01-2026-13644": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/409MD13EB09368FC543A2BEDF3B9E8F2C9A6A.PDF",
+   "sha": "",
+   "size": "553KB",
+   "title": "Reserve Bank of India (Commercial Banks – Concurrent Audit) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-credit-cards-and-debit-cards-issuance-and-conduct-directions-2025-updated-october-1-2026-13155": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/155MD.PDF",
+   "sha": "",
+   "size": "438KB",
+   "title": "Reserve Bank of India (Commercial Banks – Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-credit-facilities-directions-2025-updated-october-1-2026-13156": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/154MD.PDF",
+   "sha": "",
+   "size": "1MB",
+   "title": "Reserve Bank of India (Commercial Banks – Credit Facilities) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-credit-information-reporting-directions-2025-updated-july-01-2026-13154": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/156MD.PDF",
+   "sha": "",
+   "size": "852KB",
+   "title": "Reserve Bank of India (Commercial Banks – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-credit-risk-management-directions-2025-updated-october-01-2026-13153": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/157MD.PDF",
+   "sha": "",
+   "size": "520KB",
+   "title": "Reserve Bank of India (Commercial Banks – Credit Risk Management) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-credit-valuation-adjustment-framework-directions-2026-13729": {
+   "cat": "Commercial Banking",
+   "date": "2026-10-07",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/474MD4DC544D5A93B4A8CA3ECBF1AD165EA13.PDF",
+   "sha": "",
+   "size": "572KB",
+   "title": "Reserve Bank of India (Commercial Banks – Credit Valuation Adjustment Framework) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-cybersecurity-technology-risk-resilience-and-assurance-framework-directions-2026-updated-october-01-2026-13643": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/410MD1C1DD4C43C9C49ED9033D64902636D9C.PDF",
+   "sha": "",
+   "size": "512KB",
+   "title": "Reserve Bank of India (Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-digital-banking-channels-authorisation-amendment-directions-2026-645641": {
+   "cat": "Commercial Banking",
+   "date": "2026-12-29",
+   "pdf": "https://media.rbi.org.in/notifications/2026-12/nt3532e92186c024a4c988934d07041d07b78.pdf",
+   "sha": "",
+   "size": "225KB",
+   "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-digital-banking-channels-authorisation-directions-2025-13163": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/380MD.PDF",
+   "sha": "",
+   "size": "245KB",
+   "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-digital-payment-security-controls-directions-2026-updated-october-01-2026-13642": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/411MD1918998D1AD74F159D57664FB10E053F.PDF",
+   "sha": "",
+   "size": "405KB",
+   "title": "Reserve Bank of India (Commercial Banks – Digital Payment Security Controls) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-financial-statements-presentation-and-disclosures-directions-2025-updated-july-01-2026-13143": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/167MD.PDF",
+   "sha": "",
+   "size": "1.2MB",
+   "title": "Reserve Bank of India (Commercial Banks - Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-forthcoming-instructions-directions-2025-13137": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/173MD.PDF",
+   "sha": "",
+   "size": "300KB",
+   "title": "Reserve Bank of India (Commercial Banks – Forthcoming Instructions) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-fraud-risk-management-directions-2026-13641": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/412MD5B6CA712E156413BACDEA9DD5CF5D1EF.PDF",
+   "sha": "",
+   "size": "1.1MB",
+   "title": "Reserve Bank of India (Commercial Banks – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-governance-directions-2025-updated-october-01-2026-13161": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/149MD.PDF",
+   "sha": "",
+   "size": "637KB",
+   "title": "Reserve Bank of India (Commercial Banks - Governance) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-income-recognition-asset-classification-and-provisioning-directions-2025-updated-october-01-2026-13146": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/164MD.PDF",
+   "sha": "",
+   "size": "507KB",
+   "title": "Reserve Bank of India (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-interest-rate-deposits-directions-2025-updated-october-01-2026-13157": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/153MD.PDF",
+   "sha": "",
+   "size": "427KB",
+   "title": "Reserve Bank of India (Commercial Banks – Interest Rate on Deposits) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-interest-rates-advances-directions-2025-13149": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/161MD.PDF",
+   "sha": "",
+   "size": "318KB",
+   "title": "Reserve Bank of India (Commercial Banks – Interest Rates on Advances) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-internal-audit-function-directions-2026-updated-october-1-2026-13640": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/413MD4F9FF319B5954ED1998D65025BDCBFDA.PDF",
+   "sha": "",
+   "size": "760KB",
+   "title": "Reserve Bank of India (Commercial Banks - Internal Audit Function) Directions, 2026 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-internal-ombudsman-directions-2026-13271": {
+   "cat": "Consumer Education and Protection",
+   "date": "2026-01-14",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/380MD14012026DAD56B73DC944F02AEA4530EC779AD7F.PDF",
+   "sha": "",
+   "size": "293KB",
+   "title": "Reserve Bank of India (Commercial Banks - Internal Ombudsman) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-kisan-credit-card-kcc-scheme-directions-2026-13522": {
+   "cat": "Financial Inclusion and Development",
+   "date": "2026-06-19",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/402MD09973277BFE449CC8E21A0C9634191F2.PDF",
+   "sha": "",
+   "size": "398KB",
+   "title": "Reserve Bank of India [ Commercial Banks - Kisan Credit Card (KCC) Scheme ] Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-know-your-customer-directions-2025-updated-november-27-2026-13141": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/169MD.PDF",
+   "sha": "",
+   "size": "732KB",
+   "title": "Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-managing-risks-outsourcing-directions-2025-13139": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/171MD.PDF",
+   "sha": "",
+   "size": "410KB",
+   "title": "Reserve Bank of India (Commercial Banks – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-minimum-capital-requirements-market-risk-directions-2026-13705": {
+   "cat": "Commercial Banking",
+   "date": "2026-09-21",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/472MDACBA450D67234F52BA2983DA6AED9DFC.PDF",
+   "sha": "",
+   "size": "551KB",
+   "title": "Reserve Bank of India (Commercial Banks - Minimum Capital Requirements for Market Risk) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-miscellaneous-directions-2025-updated-october-19-2026-13136": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/174MD.PDF",
+   "sha": "",
+   "size": "1.4MB",
+   "title": "Reserve Bank of India (Commercial Banks – Miscellaneous) Directions, 2025 (Updated as on October 19, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-miscellaneous-supervisory-directions-2026-updated-october-01-2026-13637": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/416MD53D6A6765E6649B6AAABB58C0E4C7EFB.PDF",
+   "sha": "",
+   "size": "478KB",
+   "title": "Reserve Bank of India (Commercial Banks – Miscellaneous) Supervisory Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-prudential-norms-capital-adequacy-directions-2025-updated-october-07-2026-13159": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/151MD.PDF",
+   "sha": "",
+   "size": "1.9MB",
+   "title": "Reserve Bank of India (Commercial Banks - Prudential Norms on Capital Adequacy) Directions, 2025 (Updated as on October 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-prudential-norms-declaration-dividend-and-remittances-profits-directions-2026-13319": {
+   "cat": "Commercial Banking",
+   "date": "2026-03-10",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/387MD1003202698CBFA3D29254532B33C97C231B6F7D8.PDF",
+   "sha": "",
+   "size": "442KB",
+   "title": "Reserve Bank of India (Commercial Banks – Prudential Norms on Declaration of Dividend and Remittances of Profits) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-resolution-stressed-assets-directions-2025-updated-october-1-2026-13145": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/165MD.PDF",
+   "sha": "",
+   "size": "645KB",
+   "title": "Reserve Bank of India (Commercial Banks – Resolution of Stressed Assets) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-resource-raising-norms-directions-2025-13158": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/152MD.PDF",
+   "sha": "",
+   "size": "243KB",
+   "title": "Reserve Bank of India (Commercial Banks – Resource Raising Norms) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-responsible-business-conduct-directions-2025-updated-october-1-2026-13140": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/170MD.PDF",
+   "sha": "",
+   "size": "1.1MB",
+   "title": "Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-securitisation-transactions-directions-2025-13150": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/160MD.PDF",
+   "sha": "",
+   "size": "461KB",
+   "title": "Reserve Bank of India (Commercial Banks – Securitisation Transactions) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-statutory-audit-directions-2026-updated-october-01-2026-13639": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/414MDEB929BD427B7443C98B182F2A13E1396.PDF",
+   "sha": "",
+   "size": "2.2MB",
+   "title": "Reserve Bank of India (Commercial Banks – Statutory Audit) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-supervisory-returns-directions-2026-13638": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/415MD17AD8787C68848D58600F61E35468861.PDF",
+   "sha": "",
+   "size": "971KB",
+   "title": "Reserve Bank of India (Commercial Banks – Supervisory Returns) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-transfer-and-distribution-credit-risk-directions-2025-updated-october-01-2026-13151": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/159MD.PDF",
+   "sha": "",
+   "size": "510KB",
+   "title": "Reserve Bank of India (Commercial Banks - Transfer and Distribution of Credit Risk) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-treatment-wilful-defaulters-and-large-defaulters-directions-2025-13144": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/166MD.PDF",
+   "sha": "",
+   "size": "468KB",
+   "title": "Reserve Bank of India (Commercial Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-undertaking-financial-services-directions-2025-updated-october-05-2026-13162": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/148MD.PDF",
+   "sha": "",
+   "size": "402KB",
+   "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 (Updated as on December 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-commercial-banks-voluntary-amalgamation-directions-2025-13165": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/146MD.PDF",
+   "sha": "",
+   "size": "305KB",
+   "title": "Reserve Bank of India (Commercial Banks – Voluntary Amalgamation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-conduct-government-business-agency-banks-abs-payment-agency-commission-and-oversight-abs-directions-2026-13443": {
+   "cat": "Banker to Government and Banks",
+   "date": "2026-04-30",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/400MDEF6FB735DC5A48308F688DCB9BA11A65.PDF",
+   "sha": "",
+   "size": "529KB",
+   "title": "Reserve Bank of India [ Conduct of Government Business by Agency Banks (ABs) – Payment of Agency Commission and Oversight of ABs ] Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-core-investment-companies-directions-2025-updated-march-10-2026-12937": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/367MD6F29605A9F984829B1DDFA72799197BB.PDF",
+   "sha": "",
+   "size": "474KB",
+   "title": "Reserve Bank of India (Core Investment Companies) Directions, 2025 (Updated as on March 10, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-credit-information-companies-cybersecurity-technology-risk-resilience-and-assurance-framework-directions-2026-13583": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/470MD9D03D4E25E864955B59B7A17DA164DB9.PDF",
+   "sha": "",
+   "size": "499KB",
+   "title": "Reserve Bank of India (Credit Information Companies – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-credit-information-companies-directions-2025-updated-july-01-2026-12926": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/378MD65D46FCCF0C34491B34505C6E1DACFFE.PDF",
+   "sha": "",
+   "size": "1000KB",
+   "title": "Reserve Bank of India (Credit Information Companies) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-credit-information-companies-internal-ombudsman-directions-2026-13276": {
+   "cat": "Consumer Education and Protection",
+   "date": "2026-01-14",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOT38578CF3B232A694DBEAB2A9CE71848DCA1.PDF",
+   "sha": "",
+   "size": "313KB",
+   "title": "Reserve Bank of India (Credit Information Companies - Internal Ombudsman) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-credit-information-companies-managing-risks-outsourcing-directions-2025-12925": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/379MD4FB63C400E634A6EA5E9F800150E0643.PDF",
+   "sha": "",
+   "size": "352KB",
+   "title": "Reserve Bank of India (Credit Information Companies – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-credit-information-companies-miscellaneous-supervisory-directions-2026-13582": {
+   "cat": "Co-operative Banking",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/471MD76C394F39ABC4C0998D865E923481A06.PDF",
+   "sha": "",
+   "size": "404KB",
+   "title": "Reserve Bank of India (Credit Information Companies - Miscellaneous) Supervisory Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-digital-payments-card-based-transaction-directions-2026-13760": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-11-27",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/477MD27112026EF6EF971FB54489288F4B731B409D9CE.PDF",
+   "sha": "",
+   "size": "433KB",
+   "title": "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-digital-payments-customer-protection-directions-2026-645397": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-12-24",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF",
+   "sha": "",
+   "size": "227KB",
+   "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-disbursement-government-pension-agency-banks-abs-directions-2026-updated-june-24-2026-13442": {
+   "cat": "Banker to Government and Banks",
+   "date": "2026-04-30",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/399MDAD236E83FDD240EEB29F1F5E2DBAD333.PDF",
+   "sha": "",
+   "size": "339KB",
+   "title": "Reserve Bank of India [ Disbursement of Government Pension by Agency Banks (ABs) ] Directions, 2026 (Updated as on June 24, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-domestic-money-transfer-directions-2026-13752": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-11-11",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/476MDDC5A297B05094F8096910FE97E1AD34D.PDF",
+   "sha": "",
+   "size": "189KB",
+   "title": "Reserve Bank of India (Domestic Money Transfer) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-financial-benchmark-administrators-directions-2023-12581": {
+   "cat": "Financial Markets",
+   "date": "2023-12-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI98FBA281220235418D645715946F7A2C8905B39411F40.PDF",
+   "sha": "",
+   "size": "685KB",
+   "title": "Reserve Bank of India (Financial Benchmark Administrators) Directions, 2023"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-forward-contracts-government-securities-directions-2025-updated-september-22-2026-12784": {
+   "cat": "Financial Markets",
+   "date": "2025-02-21",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT117115BA3350C4D4AEABEF8DE4C2BCDE7BB.PDF",
+   "sha": "",
+   "size": "360KB",
+   "title": "Reserve Bank of India (Forward Contracts in Government Securities) Directions, 2025 (Updated as on September 22, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-government-securities-lending-directions-2023-12580": {
+   "cat": "Financial Markets",
+   "date": "2023-12-27",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/GSLDIRECTIONS0AF9CACC130344C0A261EAD47F277AF0.PDF",
+   "sha": "",
+   "size": "361KB",
+   "title": "Reserve Bank of India (Government Securities Lending) Directions, 2023"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-housing-finance-companies-directions-2025-updated-october-01-2026-12939": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/365MD8214102C853241B98E06B2123AB42657.PDF",
+   "sha": "",
+   "size": "817KB",
+   "title": "Reserve Bank of India (Housing Finance Companies) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-acquisition-and-holding-shares-or-voting-rights-directions-2025-updated-october-1-2026-13086": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/222MD.PDF",
+   "sha": "",
+   "size": "394KB",
+   "title": "Reserve Bank of India (Local Area Banks – Acquisition and Holding of Shares or Voting Rights) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-asset-liability-management-directions-2025-13070": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/237MD.PDF",
+   "sha": "",
+   "size": "484KB",
+   "title": "Reserve Bank of India (Local Area Banks – Asset Liability Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-branch-authorisation-directions-2025-updated-october-01-2026-13084": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/224MD.PDF",
+   "sha": "",
+   "size": "649KB",
+   "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-cash-reserve-ratio-and-statutory-liquidity-ratio-directions-2025-updated-november-27-2026-13081": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/226MD.PDF",
+   "sha": "",
+   "size": "573KB",
+   "title": "Reserve Bank of India (Local Area Banks – Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-october-01-2026-13071": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/236MD.PDF",
+   "sha": "",
+   "size": "828KB",
+   "title": "Reserve Bank of India (Local Area Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-compliance-function-directions-2026-13609": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/444MDF1F447E6FD10463DAEDCAA55AEBC11ED.PDF",
+   "sha": "",
+   "size": "968KB",
+   "title": "Reserve Bank of India (Local Area Banks - Compliance Function) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-concentration-risk-management-directions-2025-13074": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/233MD.PDF",
+   "sha": "",
+   "size": "300KB",
+   "title": "Reserve Bank of India (Local Area Banks – Concentration Risk Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-concurrent-audit-directions-2026-updated-october-01-2026-13608": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/445MD0C4C20C6998646ABAC1E8634D932999D.PDF",
+   "sha": "",
+   "size": "529KB",
+   "title": "Reserve Bank of India (Local Area Banks – Concurrent Audit) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-credit-facilities-directions-2025-updated-april-01-2026-13078": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/229MD.PDF",
+   "sha": "",
+   "size": "512KB",
+   "title": "Reserve Bank of India (Local Area Banks – Credit Facilities) Directions, 2025 (Updated as on April 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-credit-information-reporting-directions-2025-updated-july-01-2026-13076": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/231MD.PDF",
+   "sha": "",
+   "size": "875KB",
+   "title": "Reserve Bank of India (Local Area Banks – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-credit-risk-management-directions-2025-updated-july-01-2026-13075": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/232MD.PDF",
+   "sha": "",
+   "size": "485KB",
+   "title": "Reserve Bank of India (Local Area Banks – Credit Risk Management) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-debit-cards-issuance-and-conduct-directions-2025-updated-october-1-2026-13077": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/230MD.PDF",
+   "sha": "",
+   "size": "288KB",
+   "title": "Reserve Bank of India (Local Area Banks – Debit Cards: Issuance and Conduct) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-digital-banking-channels-authorisation-directions-2025-13083": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/383MD.PDF",
+   "sha": "",
+   "size": "247KB",
+   "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-financial-statements-presentation-and-disclosures-directions-2025-updated-18-2026-13066": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/241MD.PDF",
+   "sha": "",
+   "size": "736KB",
+   "title": "Reserve Bank of India (Local Area Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on May 18, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-fraud-risk-management-directions-2026-13607": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/446MDF0DB1395806B4600842005FCA98583BE.PDF",
+   "sha": "",
+   "size": "1.1MB",
+   "title": "Reserve Bank of India (Local Area Banks – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-governance-directions-2025-updated-october-01-2026-13082": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/225MD.PDF",
+   "sha": "",
+   "size": "570KB",
+   "title": "भारतीय रिजर्व बैंक (स्थानीय क्षेत्र बैंक – अभिशासन) निदेश, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-income-recognition-asset-classification-and-provisioning-directions-2025-updated-october-1-2026-13069": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/238MD.PDF",
+   "sha": "",
+   "size": "407KB",
+   "title": "Reserve Bank of India (Local Area Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-interest-rate-deposits-directions-2025-updated-october-01-2026-13079": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/228MD.PDF",
+   "sha": "",
+   "size": "387KB",
+   "title": "Reserve Bank of India (Local Area Banks – Interest Rate on Deposits) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-interest-rates-advances-directions-2025-13072": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/235MD.PDF",
+   "sha": "",
+   "size": "327KB",
+   "title": "Reserve Bank of India (Local Area Banks – Interest Rates on Advances) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-internal-audit-function-directions-2026-updated-october-1-2026-13606": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/447MDBF165A2602F944F79E739038F8807402.PDF",
+   "sha": "",
+   "size": "789KB",
+   "title": "Reserve Bank of India (Local Area Banks - Internal Audit Function) Directions, 2026 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-know-your-customer-directions-2025-updated-november-27-2026-13064": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/243MD.PDF",
+   "sha": "",
+   "size": "727KB",
+   "title": "Reserve Bank of India (Local Area Banks – Know Your Customer) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-managing-risks-outsourcing-directions-2025-13062": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/245MD.PDF",
+   "sha": "",
+   "size": "337KB",
+   "title": "Reserve Bank of India (Local Area Banks – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-miscellaneous-directions-2025-updated-october-05-2026-13061": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/246MD.PDF",
+   "sha": "",
+   "size": "1.4MB",
+   "title": "Reserve Bank of India (Local Area Banks – Miscellaneous) Directions, 2025 (Updated as on December 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-miscellaneous-supervisory-directions-2026-updated-october-01-2026-13603": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/450MD9EEAB01F633148768CC03DEEA746654E.PDF",
+   "sha": "",
+   "size": "449KB",
+   "title": "Reserve Bank of India (Local Area Banks – Miscellaneous) Supervisory Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-prudential-norms-capital-adequacy-directions-2025-13080": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/227MD.PDF",
+   "sha": "",
+   "size": "793KB",
+   "title": "Reserve Bank of India (Local Area Banks – Prudential Norms on Capital Adequacy) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-prudential-norms-declaration-dividend-directions-2026-13324": {
+   "cat": "Commercial Banking",
+   "date": "2026-03-10",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/389MD100320260CC22242233B4A46883801B79C02FE8B.PDF",
+   "sha": "",
+   "size": "413KB",
+   "title": "Reserve Bank of India (Local Area Banks – Prudential Norms on Declaration of Dividend) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-resolution-stressed-assets-directions-2025-updated-october-1-2026-13068": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/239MD.PDF",
+   "sha": "",
+   "size": "452KB",
+   "title": "Reserve Bank of India (Local Area Banks – Resolution of Stressed Assets) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-responsible-business-conduct-directions-2025-updated-october-1-2026-13063": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/244MD.PDF",
+   "sha": "",
+   "size": "759KB",
+   "title": "Reserve Bank of India (Local Area Banks - Responsible Business Conduct) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-statutory-audit-directions-2026-updated-october-01-2026-13605": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/448MDEB239D081FB94715A7DA64D5F34CC51D.PDF",
+   "sha": "",
+   "size": "2.1MB",
+   "title": "Reserve Bank of India (Local Area Banks – Statutory Audit) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-supervisory-returns-directions-2026-13604": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/449MD116AEA06D1C141EDA717FDD5B72BB988.PDF",
+   "sha": "",
+   "size": "688KB",
+   "title": "Reserve Bank of India (Local Area Banks - Supervisory Returns) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-transfer-and-distribution-credit-risk-directions-2025-updated-october-01-2026-13073": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/234MD.PDF",
+   "sha": "",
+   "size": "366KB",
+   "title": "Reserve Bank of India (Local Area Banks – Transfer and Distribution of Credit Risk) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-treatment-wilful-defaulters-and-large-defaulters-directions-2025-13067": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/240MD.PDF",
+   "sha": "",
+   "size": "463KB",
+   "title": "Reserve Bank of India (Local Area Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-local-area-banks-voluntary-amalgamation-directions-2025-13085": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/223MD.PDF",
+   "sha": "",
+   "size": "296KB",
+   "title": "Reserve Bank of India (Local Area Banks – Voluntary Amalgamation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-mortgage-guarantee-companies-directions-2025-updated-march-10-2026-12935": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/369MD595FB8D5A60A4858AEADC3DA61569214.PDF",
+   "sha": "",
+   "size": "428KB",
+   "title": "Reserve Bank of India (Mortgage Guarantee Companies) Directions, 2025 (Updated as on March 10, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-bank-prepaid-payment-instruments-issuers-internal-ombudsman-directions-2026-13275": {
+   "cat": "Consumer Education and Protection",
+   "date": "2026-01-14",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/384MD14012026E275757688DE4E68AF9813B3B9491E4B.PDF",
+   "sha": "",
+   "size": "285KB",
+   "title": "Reserve Bank of India (Non-Bank Prepaid Payment Instruments Issuers - Internal Ombudsman) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-acceptance-public-deposits-directions-2025-updated-april-15-2026-12958": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/346MD6C1FC3FFE3E84415B12A1C05642FD3E3.PDF",
+   "sha": "",
+   "size": "383KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Directions, 2025 (Updated as on April 15, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-account-aggregator-directions-2025-12936": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/368MDA3A72C813679452CB0A291E6B300DB59.PDF",
+   "sha": "",
+   "size": "332KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Account Aggregator) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-acquisition-shareholding-or-control-directions-2025-12964": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/340MD4B77ED4B942E4F9FBECA5673D0360BA3.PDF",
+   "sha": "",
+   "size": "312KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-asset-liability-management-directions-2025-updated-july-01-2026-12949": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/355MDDFD8E87964DD4F529248131781B5812F.PDF",
+   "sha": "",
+   "size": "639KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Asset Liability Management) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-auditors-report-directions-2026-13585": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/468MDF194492AB28E4600BEA9DFBF8D32CC13.PDF",
+   "sha": "",
+   "size": "602KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Auditor’s Report) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-branch-authorisation-directions-2025-updated-april-15-2026-12962": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/342MD6D0E541E684A451BB4BB80C4819B2BB1.PDF",
+   "sha": "",
+   "size": "262KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Directions, 2025 (Updated as on April 15, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-july-01-2026-12950": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/354MD1F909E42C44E481085D47ECF16A9EE26.PDF",
+   "sha": "",
+   "size": "333KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-climate-finance-and-management-climate-change-risks-directions-2025-12940": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/364MD89C593EA3A124B1491E797D1A752110F.PDF",
+   "sha": "",
+   "size": "279KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Climate Finance and Management of Climate Change Risks) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-compliance-function-directions-2026-13593": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/460MD930686EC27D04B4AA9DF4A3481CDD465.PDF",
+   "sha": "",
+   "size": "749KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Compliance Function) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-concentration-risk-management-directions-2025-updated-august-25-2026-12953": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/351MD74108723E6DA484E954DB9D2C7ED184C.PDF",
+   "sha": "",
+   "size": "407KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Concentration Risk Management) Directions, 2025 (Updated as on August 25, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-credit-cards-issuance-and-conduct-directions-2025-12956": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/348MD993245D8570047299D1814811F20AFEE.PDF",
+   "sha": "",
+   "size": "449KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Credit Cards: Issuance and Conduct) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-credit-facilities-directions-2025-updated-july-15-2026-12957": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/347MD5CC21D3597C04354B67A42A1A4CB439C.PDF",
+   "sha": "",
+   "size": "542KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025 (updated as on July 15, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-credit-information-reporting-directions-2025-updated-july-01-2026-12955": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/349MD04B1F5EC16D84779BC61D9CC40552401.PDF",
+   "sha": "",
+   "size": "882KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-credit-risk-management-directions-2025-updated-july-01-2026-12954": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/350MDEF81E70DAB50429898EB2CF07BBCA09E.PDF",
+   "sha": "",
+   "size": "370KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Credit Risk Management) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-cybersecurity-technology-risk-resilience-and-assurance-framework-directions-2026-13592": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/461MD9FAF2CD7550844EE9A70C884DBE4A8A6.PDF",
+   "sha": "",
+   "size": "539KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-digital-payment-security-controls-directions-2026-13591": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/462MD7323FF342D124FAF9BC3B3F7E4F837A5.PDF",
+   "sha": "",
+   "size": "413KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Digital Payment Security Controls) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-financial-statements-presentation-and-disclosures-directions-2025-updated-july-01-2026-12945": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/359MD22B81FAE1AB9481BA79541602ADD032D.PDF",
+   "sha": "",
+   "size": "743KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-fraud-risk-management-directions-2026-13590": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/463MDC5167A28A3B24A2B856804E201261635.PDF",
+   "sha": "",
+   "size": "1.1MB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-governance-directions-2025-updated-june-24-2026-12960": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/344MD22F0E87F6DD848919A6459236939D76F.PDF",
+   "sha": "",
+   "size": "489KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Governance) Directions, 2025 (Updated as on June 24, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-income-recognition-asset-classification-and-provisioning-directions-2025-updated-october-01-2026-12948": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/356MD4F8109CA54BE44A9805C5300601F8A11.PDF",
+   "sha": "",
+   "size": "384KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-internal-audit-function-directions-2026-13589": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/464MD4F5E2EE83BB848DFB6B3475F8B91F45B.PDF",
+   "sha": "",
+   "size": "759KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Internal Audit Function) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-internal-ombudsman-directions-2026-13274": {
+   "cat": "Consumer Education and Protection",
+   "date": "2026-01-14",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/383MD14012026559E41DD96224880B75EDB2B96E4BD8B.PDF",
+   "sha": "",
+   "size": "294KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Internal Ombudsman) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-know-your-customer-directions-2025-updated-december-29-2025-12943": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/361MD1E2F8EA063454AD5AFA1D02A1BA5ACA7.PDF",
+   "sha": "",
+   "size": "589KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Know Your Customer) Directions, 2025 (Updated as on December 29, 2025)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-managing-risks-outsourcing-directions-2025-12941": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/363MD40F22B0CDF734E3C884A9CBCE5DF9194.PDF",
+   "sha": "",
+   "size": "505KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-microfinance-institution-directions-2025-12933": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/371MD93444E1CFB2749C6A9F8F0182794522B.PDF",
+   "sha": "",
+   "size": "313KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Microfinance Institution) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-miscellaneous-directions-2025-updated-february-26-2026-12931": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/373MD7F3656C99F764E2F9CE1BC4A1337861F.PDF",
+   "sha": "",
+   "size": "330KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Directions, 2025 (Updated as on February 26, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-miscellaneous-supervisory-directions-2026-13586": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/467MD9CF8CD4ED6364DEEAB5E2638BC39ABA8.PDF",
+   "sha": "",
+   "size": "334KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Supervisory Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-peer-peer-lending-platform-directions-2025-12934": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/370MD60843CF99DE6468CA026BF367311796E.PDF",
+   "sha": "",
+   "size": "732KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Peer to Peer Lending Platform) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-prudential-norms-capital-adequacy-directions-2025-updated-july-01-2026-12959": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/345MDAB71EF5B2D534D7B92C654742BDF9A77.PDF",
+   "sha": "",
+   "size": "656KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Prudential Norms on Capital Adequacy) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-prudential-norms-declaration-dividends-directions-2025-updated-july-01-2026-12944": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/360MD1E07039E1DCA455B8CCB9D0C4BFD4BBE.PDF",
+   "sha": "",
+   "size": "357KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Prudential Norms on Declaration of Dividends) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-registration-exemptions-and-framework-scale-based-regulation-directions-2025-updated-july-01-2026-12965": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/339MD7166A79E96D64572B378949D3972DBD1.PDF",
+   "sha": "",
+   "size": "481KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-resolution-stressed-assets-directions-2025-updated-october-1-2026-12947": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/357MD501BDDC9758E40B592D1AD2D919CC6AF.PDF",
+   "sha": "",
+   "size": "752KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Resolution of Stressed Assets) Directions, 2025 (updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-responsible-business-conduct-directions-2025-updated-july-1-2026-12942": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/362MD26CA543937BA439A97E1BCFC08CF5808.PDF",
+   "sha": "",
+   "size": "484KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Responsible Business Conduct) Directions, 2025 (Updated as on July 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-securitisation-transactions-directions-2025-updated-july-01-2026-12951": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/353MD9A35481FC07E4D1199A62E5C2356B0C4.PDF",
+   "sha": "",
+   "size": "480KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Securitisation Transactions) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-statutory-audit-directions-2026-13588": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/465MD03A0FCE0832642DDAAE82DB2FBC920C8.PDF",
+   "sha": "",
+   "size": "948KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Statutory Audit) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-supervisory-returns-directions-2026-13587": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/466MD8895831DD9DF4F4ABD6342045EB4509C.PDF",
+   "sha": "",
+   "size": "762KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Supervisory Returns) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-transfer-and-distribution-credit-risk-directions-2025-updated-july-01-2026-12952": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/352MDCF4E55B0ACD24FCC8AED1C715997F0F9.PDF",
+   "sha": "",
+   "size": "393KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Transfer and Distribution of Credit Risk) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-treatment-wilful-defaulters-and-large-defaulters-directions-2025-updated-july-01-2026-12946": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/358MDB0FF0CDD07C04BFAB5A97494E9BB7104.PDF",
+   "sha": "",
+   "size": "487KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-undertaking-financial-services-directions-2025-updated-october-05-2026-12961": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/343MD54448C9FA65A429BB5AFADBB162904F1.PDF",
+   "sha": "",
+   "size": "510KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Undertaking of Financial Services) Directions, 2025 (Updated as on December 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-voluntary-amalgamation-directions-2025-12963": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/341MDDF7F3A9C8BF2439D828E773D444D7FD3.PDF",
+   "sha": "",
+   "size": "271KB",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Voluntary Amalgamation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-operative-financial-holding-companies-directions-2025-updated-december-05-2025-12932": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/372MD72894C1BCD6646C582BDF57824ED849B.PDF",
+   "sha": "",
+   "size": "323KB",
+   "title": "Reserve Bank of India (Non-Operative Financial Holding Companies) Directions, 2025 (Updated as on December 05, 2025)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-non-resident-investment-debt-instruments-directions-2026-13779": {
+   "cat": "Financial Markets",
+   "date": "2026-12-04",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF",
+   "sha": "",
+   "size": "417KB",
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payment-systems-miscellaneous-directions-2026-645398": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-12-24",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF",
+   "sha": "",
+   "size": "317KB",
+   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payment-systems-operational-governance-directions-2026-645418": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-12-24",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/483MD234CE71310B5406C882267FD20999F9A.PDF",
+   "sha": "",
+   "size": "314KB",
+   "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-acquisition-and-holding-shares-or-voting-rights-directions-2025-updated-october-1-2026-13104": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/205MD.PDF",
+   "sha": "",
+   "size": "434KB",
+   "title": "Reserve Bank of India (Payments Banks – Acquisition and Holding of Shares or Voting Rights) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-asset-liability-management-directions-2025-13093": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/215MD.PDF",
+   "sha": "",
+   "size": "1MB",
+   "title": "Reserve Bank of India (Payments Banks – Asset Liability Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-branch-authorisation-directions-2025-updated-october-01-2026-13102": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/207MD.PDF",
+   "sha": "",
+   "size": "622KB",
+   "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-cash-reserve-ratio-and-statutory-liquidity-ratio-directions-2025-updated-november-27-2026-13098": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/210MD.PDF",
+   "sha": "",
+   "size": "568KB",
+   "title": "Reserve Bank of India (Payments Banks – Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-october-01-2026-13094": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/214MD.PDF",
+   "sha": "",
+   "size": "799KB",
+   "title": "Reserve Bank of India (Payments Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-compliance-function-directions-2026-13627": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/426MDAC33102EE3FA40DA842AAF54921D76DD.PDF",
+   "sha": "",
+   "size": "968KB",
+   "title": "Reserve Bank of India (Payments Banks - Compliance Function) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-concurrent-audit-directions-2026-updated-october-01-2026-13626": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/427MD7FCE1B261A9043DC9F6B526DAC24BCF3.PDF",
+   "sha": "",
+   "size": "510KB",
+   "title": "Reserve Bank of India (Payments Banks – Concurrent Audit) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-cybersecurity-technology-risk-resilience-and-assurance-framework-directions-2026-updated-october-01-2026-13625": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/428MD47757204F5E54CE99FB1E19E8C458655.PDF",
+   "sha": "",
+   "size": "478KB",
+   "title": "Reserve Bank of India (Payments Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-debit-cards-issuance-and-conduct-directions-2025-updated-october-1-2026-13095": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/213MD.PDF",
+   "sha": "",
+   "size": "303KB",
+   "title": "Reserve Bank of India (Payments Banks – Debit Cards: Issuance and Conduct) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-digital-banking-channels-authorisation-directions-2025-13101": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/382MD.PDF",
+   "sha": "",
+   "size": "219KB",
+   "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-digital-payment-security-controls-directions-2026-updated-october-01-2026-13624": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/429MD335484C7D27C4AC58720D636CA735A25.PDF",
+   "sha": "",
+   "size": "416KB",
+   "title": "Reserve Bank of India (Payments Banks – Digital Payment Security Controls) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-financial-statements-presentation-and-disclosures-directions-2025-updated-april-1-2026-13092": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/216MD.PDF",
+   "sha": "",
+   "size": "838KB",
+   "title": "Reserve Bank of India (Payments Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on April 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-fraud-risk-management-directions-2026-13623": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/430MD8AFE9055BACE46968BC6E8CB3112471B.PDF",
+   "sha": "",
+   "size": "978KB",
+   "title": "Reserve Bank of India (Payments Banks – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-governance-directions-2025-updated-october-01-2026-13099": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/209MD.PDF",
+   "sha": "",
+   "size": "579KB",
+   "title": "Reserve Bank of India (Payments Banks - Governance) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-interest-rate-deposits-directions-2025-updated-october-01-2026-13096": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/212MD.PDF",
+   "sha": "",
+   "size": "284KB",
+   "title": "Reserve Bank of India (Payments Banks – Interest Rate on Deposits) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-internal-audit-function-directions-2026-updated-october-1-2026-13622": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/431MDACE5BE38F43D4579B03E9DF6F96DA7B7.PDF",
+   "sha": "",
+   "size": "789KB",
+   "title": "Reserve Bank of India (Payments Banks - Internal Audit Function) Directions, 2026 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-internal-ombudsman-directions-2026-13273": {
+   "cat": "Consumer Education and Protection",
+   "date": "2026-01-14",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOT3821EAEF90E037B4061A91775A5525510C3.PDF",
+   "sha": "",
+   "size": "285KB",
+   "title": "Reserve Bank of India (Payments Banks - Internal Ombudsman) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-know-your-customer-directions-2025-updated-november-27-2026-13090": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/218MD.PDF",
+   "sha": "",
+   "size": "712KB",
+   "title": "Reserve Bank of India (Payments Banks – Know Your Customer) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-managing-risks-outsourcing-directions-2025-13088": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/220MD.PDF",
+   "sha": "",
+   "size": "300KB",
+   "title": "Reserve Bank of India (Payments Banks – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-miscellaneous-directions-2025-updated-october-01-2026-13087": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/221MD.PDF",
+   "sha": "",
+   "size": "1.4MB",
+   "title": "Reserve Bank of India (Payments Banks – Miscellaneous) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-miscellaneous-supervisory-directions-2026-updated-october-01-2026-13619": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/434MDB0864F4A89F445818734DA5107794020.PDF",
+   "sha": "",
+   "size": "400KB",
+   "title": "Reserve Bank of India (Payments Banks – Miscellaneous) Supervisory Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-prudential-norms-capital-adequacy-directions-2025-updated-october-7-2026-13097": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/211MD.PDF",
+   "sha": "",
+   "size": "967KB",
+   "title": "Reserve Bank of India (Payments Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (updated as on October 7, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-prudential-norms-declaration-dividend-directions-2026-13321": {
+   "cat": "Commercial Banking",
+   "date": "2026-03-10",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/388MD10032026C9C28BA2FD904454A24EE40607D82CC7.PDF",
+   "sha": "",
+   "size": "404KB",
+   "title": "Reserve Bank of India (Payments Banks – Prudential Norms on Declaration of Dividend) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-responsible-business-conduct-directions-2025-updated-october-1-2026-13089": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/219MD.PDF",
+   "sha": "",
+   "size": "748KB",
+   "title": "Reserve Bank of India (Payments Banks - Responsible Business Conduct) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-statutory-audit-directions-2026-updated-october-01-2026-13621": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/432MD02061AE612F1453BAD8A821EBECC8F58.PDF",
+   "sha": "",
+   "size": "1.5MB",
+   "title": "Reserve Bank of India (Payments Banks – Statutory Audit) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-supervisory-returns-directions-2026-13620": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/433MD144CFE8D6C744FDABF82F09A06E54704.PDF",
+   "sha": "",
+   "size": "675KB",
+   "title": "Reserve Bank of India (Payments Banks - Supervisory Returns) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-undertaking-financial-services-directions-2025-updated-december-05-2025-13100": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/208MD.PDF",
+   "sha": "",
+   "size": "236KB",
+   "title": "Reserve Bank of India (Payments Banks – Undertaking of Financial Services) Directions, 2025 (Updated as on December 05, 2025)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-payments-banks-voluntary-amalgamation-directions-2025-13103": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/206MD.PDF",
+   "sha": "",
+   "size": "292KB",
+   "title": "Reserve Bank of India (Payments Banks – Voluntary Amalgamation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-prevention-market-abuse-directions-2019-11500": {
+   "cat": "Financial Markets",
+   "date": "2019-03-15",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT141DCB01288F6D24552A898041355981711.PDF",
+   "sha": "",
+   "size": "166KB",
+   "title": "Reserve Bank of India (Prevention of Market Abuse) Directions, 2019"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-asset-liability-management-directions-2025-13045": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/261MD.PDF",
+   "sha": "",
+   "size": "453KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Asset Liability Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-branch-authorisation-directions-2025-13060": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/247MD.PDF",
+   "sha": "",
+   "size": "581KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Branch Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-cash-reserve-ratio-and-statutory-liquidity-ratio-directions-2025-updated-november-27-2026-13056": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/250MD.PDF",
+   "sha": "",
+   "size": "500KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-18-2026-13046": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/260MD.PDF",
+   "sha": "",
+   "size": "449KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on May 18, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-concentration-risk-management-directions-2025-13049": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/257MD.PDF",
+   "sha": "",
+   "size": "300KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Concentration Risk Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-credit-cards-and-debit-cards-issuance-and-conduct-directions-2025-13052": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/254MD.PDF",
+   "sha": "",
+   "size": "429KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-credit-facilities-directions-2025-updated-april-01-2026-13053": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/253MD.PDF",
+   "sha": "",
+   "size": "452KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Credit Facilities) Directions, 2025 (Updated as on April 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-credit-information-reporting-directions-2025-updated-july-01-2026-13051": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/255MD.PDF",
+   "sha": "",
+   "size": "880KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-credit-risk-management-directions-2025-updated-july-01-2026-13050": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/256MD.PDF",
+   "sha": "",
+   "size": "398KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Credit Risk Management) Directions, 2025 (updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-digital-banking-channels-authorisation-directions-2025-13059": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/384MD.PDF",
+   "sha": "",
+   "size": "239KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-financial-statements-presentation-and-disclosures-directions-2025-updated-april-1-2026-13041": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/265MD4C8ABA19A5194D39A7AD1071676C3060.PDF",
+   "sha": "",
+   "size": "870KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on April 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-fraud-risk-management-directions-2026-13599": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/454MD3627FA91C182430CB1E49367CA5A9896.PDF",
+   "sha": "",
+   "size": "1002KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-governance-directions-2025-13057": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/249MD.PDF",
+   "sha": "",
+   "size": "408KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Governance) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-income-recognition-asset-classification-and-provisioning-directions-2025-updated-october-01-2026-13044": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/262MD.PDF",
+   "sha": "",
+   "size": "358KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-interest-rate-deposits-directions-2025-updated-october-01-2026-13054": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/252MD.PDF",
+   "sha": "",
+   "size": "364KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Interest Rate on Deposits) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-interest-rates-advances-directions-2025-13047": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/259MD.PDF",
+   "sha": "",
+   "size": "235KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Interest Rates on Advances) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-kisan-credit-card-kcc-scheme-directions-2026-13524": {
+   "cat": "Financial Inclusion and Development",
+   "date": "2026-06-19",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/404MDE8BE807BACAC4DA09EA3561C820C7A13.PDF",
+   "sha": "",
+   "size": "387KB",
+   "title": "Reserve Bank of India [ Regional Rural Banks - Kisan Credit Card (KCC) Scheme ] Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-know-your-customer-directions-2025-updated-november-27-2026-13040": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/266MDB4BD80DE4B394A50808E81ACC3A2358E.PDF",
+   "sha": "",
+   "size": "727KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Know Your Customer) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-miscellaneous-directions-2025-13038": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/268MD4759833478EF4A88898144BF91E4EE1B.PDF",
+   "sha": "",
+   "size": "1.3MB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Miscellaneous) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-miscellaneous-supervisory-directions-2026-13598": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/455MDC05EBF7DB224411BA9BCFB752F1AA5C3.PDF",
+   "sha": "",
+   "size": "434KB",
+   "title": "Reserve Bank of India (Regional Rural Banks - Miscellaneous) Supervisory Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-prudential-norms-capital-adequacy-directions-2025-updated-june-16-2026-13055": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/251MD.PDF",
+   "sha": "",
+   "size": "512KB",
+   "title": "Reserve Bank of India (Regional Rural Banks - Prudential Norms on Capital Adequacy) Directions, 2025 (Updated as on June 16, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-prudential-norms-declaration-dividend-directions-2026-13327": {
+   "cat": "Commercial Banking",
+   "date": "2026-03-10",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/390MD10032026A83919BF58A2481BB8240A89F25F285E.PDF",
+   "sha": "",
+   "size": "405KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Prudential Norms on Declaration of Dividend) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-resolution-stressed-assets-directions-2025-updated-october-01-2026-13043": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/263MD.PDF",
+   "sha": "",
+   "size": "542KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Resolution of Stressed Assets) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-responsible-business-conduct-directions-2025-updated-july-1-2026-13039": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/267MD96B7D24557AC47BFB051A5301120FFBB.PDF",
+   "sha": "",
+   "size": "1002KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Responsible Business Conduct) Directions, 2025 (Updated as on July 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-transfer-and-distribution-credit-risk-directions-2025-13048": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/258MD.PDF",
+   "sha": "",
+   "size": "383KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Transfer and Distribution of Credit Risk) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-treatment-wilful-defaulters-and-large-defaulters-directions-2025-13042": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/264MDC9E9F8DD7A7D4A0D8C7661B8589E8605.PDF",
+   "sha": "",
+   "size": "483KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-regional-rural-banks-undertaking-financial-services-directions-2025-updated-october-05-2026-13058": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/248MD.PDF",
+   "sha": "",
+   "size": "359KB",
+   "title": "Reserve Bank of India (Regional Rural Banks – Undertaking of Financial Services) Directions, 2025 (Updated as on December 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-asset-liability-management-directions-2025-12994": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/310MDB3001389A9CC4E929E5C95170219D08C.PDF",
+   "sha": "",
+   "size": "465KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Asset Liability Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-branch-authorisation-directions-2025-13205": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/296MD3B084D4247B940E782DCF35DE02806CB.PDF",
+   "sha": "",
+   "size": "385KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-cash-reserve-ratio-and-statutory-liquidity-ratio-directions-2025-updated-november-27-2026-13005": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/299MDEC55794FB96E4E52A5B5D0893EBE36F6.PDF",
+   "sha": "",
+   "size": "741KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-18-2026-12995": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/309MDA721C4C88C1C47618967DEE0A5DD8ECF.PDF",
+   "sha": "",
+   "size": "425KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on May 18, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-concentration-risk-management-directions-2025-12998": {
+   "cat": "Debt Management",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/306MD1B2E712A2C85493B9597D742B7D0723D.PDF",
+   "sha": "",
+   "size": "335KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-concentration-risk-management-directions-2026-644553": {
+   "cat": "Commercial Banking",
+   "date": "2026-12-10",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF",
+   "sha": "",
+   "size": "342KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-credit-facilities-directions-2025-updated-april-01-2026-13002": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/302MD9447AEE4C3A543AA970CAF17ECD0E440.PDF",
+   "sha": "",
+   "size": "487KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) Directions, 2025 (Updated as on April 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-credit-information-reporting-directions-2025-updated-july-01-2026-13000": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/304MDB8CFC8C99FB2410A82F9022648786BD0.PDF",
+   "sha": "",
+   "size": "892KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-credit-risk-management-directions-2025-updated-july-01-2026-12999": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/305MDBAA8E20812664CD58C98C7436D919C49.PDF",
+   "sha": "",
+   "size": "356KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Risk Management) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-debit-cards-issuance-and-conduct-directions-2025-13001": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/303MD6394576E32E84D3FA6634CBA70F0291A.PDF",
+   "sha": "",
+   "size": "298KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Debit Cards: Issuance and Conduct) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-digital-banking-channels-authorisation-directions-2025-13008": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/386MD2EA5A2249DB94541B485F19F9D6CEC6C.PDF",
+   "sha": "",
+   "size": "273KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-financial-statements-presentation-and-disclosures-directions-2025-updated-april-1-2026-12990": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/314MD105FDB4D92954DC8A332FDDD468727E2.PDF",
+   "sha": "",
+   "size": "682KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on April 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-fraud-risk-management-directions-2026-13602": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/451MD722AF863DDEA43F29EA4828F2038670D.PDF",
+   "sha": "",
+   "size": "954KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-governance-directions-2025-updated-25-2026-13006": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/298MD47439C1E67454650A666D90BDDE73AC3.PDF",
+   "sha": "",
+   "size": "363KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Directions, 2025 (Updated as on May 25, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-income-recognition-asset-classification-and-provisioning-directions-2025-updated-october-01-2026-12993": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/311MD325E093FC9B14A5E8D968E2BFC9A7CE2.PDF",
+   "sha": "",
+   "size": "415KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-interest-rate-deposits-directions-2025-updated-august-25-2026-13003": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/301MD61FDD3EB323E49EEA9A1DFCE704E5BF9.PDF",
+   "sha": "",
+   "size": "376KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Interest Rate on Deposits) Directions, 2025 (Updated as on August 25, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-interest-rates-advances-directions-2025-12996": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/308MD5EFEC2756D6C49D89939321BFA1112ED.PDF",
+   "sha": "",
+   "size": "244KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Interest Rates on Advances) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-kisan-credit-card-kcc-scheme-directions-2026-13525": {
+   "cat": "Financial Inclusion and Development",
+   "date": "2026-06-19",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/405MDD58E90A39C3D479CB0CF706F173BF58F.PDF",
+   "sha": "",
+   "size": "390KB",
+   "title": "Reserve Bank of India [ Rural Co-operative Banks - Kisan Credit Card (KCC) Scheme ] Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-know-your-customer-directions-2025-updated-september-18-2026-12988": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/316MDC827AC45BD1248DFB272637379D4128C.PDF",
+   "sha": "",
+   "size": "724KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Know Your Customer) Directions, 2025 (Updated as on September 18, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-managing-risks-outsourcing-directions-2025-12986": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/318MDE0794991DA36479EAF4267E99E78C5D4.PDF",
+   "sha": "",
+   "size": "308KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-miscellaneous-directions-2025-13202": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/319MDD6043B8B7A0A49CFA8C29881AE174DD6.PDF",
+   "sha": "",
+   "size": "396KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Miscellaneous) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-miscellaneous-supervisory-directions-2026-13600": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/453MD62DE2F74F5754FF89FCE75096ADFA2AF.PDF",
+   "sha": "",
+   "size": "419KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Miscellaneous) Supervisory Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-prudential-norms-capital-adequacy-directions-2025-updated-15-2026-13004": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/300MDF58DB7A7A9564C0CA00ABE5D6A0A07F1.PDF",
+   "sha": "",
+   "size": "546KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (Updated as on May 15, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-prudential-norms-declaration-dividends-directions-2025-12989": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/315MDD4D6D28D4BD84F84A93DBB459D696D04.PDF",
+   "sha": "",
+   "size": "263KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Prudential Norms on Declaration of Dividends) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-resolution-stressed-assets-directions-2025-updated-october-01-2026-12992": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/312MDED63664A2FAD47AAA2AF35B21B42D891.PDF",
+   "sha": "",
+   "size": "552KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Resolution of Stressed Assets) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-responsible-business-conduct-directions-2025-updated-july-1-2026-12987": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/317MD887462600A924B8CB0DD389AC78041C5.PDF",
+   "sha": "",
+   "size": "1.5MB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Responsible Business Conduct) Directions, 2025 (Updated as on July 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-statutory-audit-directions-2026-13601": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/452MD687C391BD41D4A4BA803192EC00E5334.PDF",
+   "sha": "",
+   "size": "893KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Statutory Audit) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-transfer-and-distribution-credit-risk-directions-2025-12997": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/307MDA2E3C66F4060495EB4262788206D4624.PDF",
+   "sha": "",
+   "size": "293KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Transfer and Distribution of Credit Risk) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-treatment-wilful-defaulters-and-large-defaulters-directions-2025-12991": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/313MD02F712F901B74064B5DFB5389AAF4635.PDF",
+   "sha": "",
+   "size": "394KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-undertaking-financial-services-directions-2025-updated-october-05-2026-13007": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/297MD8B97C3B046D84D0BAA969029B3B4F39F.PDF",
+   "sha": "",
+   "size": "361KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Undertaking of Financial Services) Directions, 2025 (Updated as on December 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-rural-co-operative-banks-voluntary-amalgamation-directions-2025-13010": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/295MD1EAD13C6D93B44E98AB6A4353542054E.PDF",
+   "sha": "",
+   "size": "319KB",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Voluntary Amalgamation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-secondary-market-transactions-government-securities-directions-2026-644542": {
+   "cat": "Financial Markets",
+   "date": "2026-12-21",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/482MD899818B40F4949EB888F22F5E9D21197.PDF",
+   "sha": "",
+   "size": "401KB",
+   "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-setting-wholly-owned-subsidiaries-foreign-banks-guidelines-2025-updated-april-1-2026-13167": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/144MD.PDF",
+   "sha": "",
+   "size": "301KB",
+   "title": "Reserve Bank of India (Setting Up of Wholly Owned Subsidiaries by Foreign Banks) Guidelines, 2025 (Updated as on April 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-acquisition-and-holding-shares-or-voting-rights-directions-2025-updated-october-1-2026-13134": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/176MD.PDF",
+   "sha": "",
+   "size": "415KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Acquisition and Holding of Shares or Voting Rights) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-asset-liability-management-directions-2025-13115": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/194MD.PDF",
+   "sha": "",
+   "size": "1.7MB",
+   "title": "Reserve Bank of India (Small Finance Banks – Asset Liability Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-branch-authorisation-directions-2025-updated-october-01-2026-13132": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/178MD.PDF",
+   "sha": "",
+   "size": "645KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-cash-reserve-ratio-and-statutory-liquidity-ratio-directions-2025-updated-november-27-2026-13128": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/181MD.PDF",
+   "sha": "",
+   "size": "514KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-october-01-2026-13116": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/193MD.PDF",
+   "sha": "",
+   "size": "860KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-climate-finance-and-management-climate-change-risks-directions-2025-updated-october-01-2026-13106": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/203MD.PDF",
+   "sha": "",
+   "size": "309KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Climate Finance and Management of Climate Change Risks) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-compliance-function-directions-2026-13636": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/417MDBF2FB62647A34F518725C7419A522A1A.PDF",
+   "sha": "",
+   "size": "968KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Compliance Function) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-concentration-risk-management-directions-2025-updated-october-01-2026-13120": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/189MD.PDF",
+   "sha": "",
+   "size": "410KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Concentration Risk Management) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-concurrent-audit-directions-2026-updated-october-01-2026-13635": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/418MD59AF663B94CE4CA4AED6B0F320D63F27.PDF",
+   "sha": "",
+   "size": "529KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Concurrent Audit) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-credit-cards-and-debit-cards-issuance-and-conduct-directions-2025-updated-october-1-2026-13123": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/186MD.PDF",
+   "sha": "",
+   "size": "444KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-credit-facilities-directions-2025-updated-october-1-2026-13124": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/185MD.PDF",
+   "sha": "",
+   "size": "1015KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Credit Facilities) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-credit-information-reporting-directions-2025-updated-july-01-2026-13122": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/187MD.PDF",
+   "sha": "",
+   "size": "882KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-credit-risk-management-directions-2025-updated-october-01-2026-13121": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/188MD.PDF",
+   "sha": "",
+   "size": "446KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Credit Risk Management) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-cybersecurity-technology-risk-resilience-and-assurance-framework-directions-2026-updated-october-01-2026-13634": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/419MD2FBDBDE1A8C948B79579A76A9BC83E21.PDF",
+   "sha": "",
+   "size": "482KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-digital-banking-channels-authorisation-directions-2025-13131": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/381MD.PDF",
+   "sha": "",
+   "size": "224KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-digital-payment-security-controls-directions-2026-updated-october-01-2026-13633": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/420MD29384D707EBB4C938067734D3B24D278.PDF",
+   "sha": "",
+   "size": "380KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Digital Payment Security Controls) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-financial-statements-presentation-and-disclosures-directions-2025-updated-july-01-2026-13111": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/198MD.PDF",
+   "sha": "",
+   "size": "1.2MB",
+   "title": "Reserve Bank of India (Small Finance Banks - Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-fraud-risk-management-directions-2026-13632": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/421MD045AAA3F34354D88B80AB52E2EFBBBA1.PDF",
+   "sha": "",
+   "size": "1.1MB",
+   "title": "Reserve Bank of India (Small Finance Banks – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-governance-directions-2025-updated-october-01-2026-13129": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/180MD.PDF",
+   "sha": "",
+   "size": "591KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Governance) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-income-recognition-asset-classification-and-provisioning-directions-2025-updated-october-01-2026-13114": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/195MD.PDF",
+   "sha": "",
+   "size": "515KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-interest-rate-deposits-directions-2025-updated-october-01-2026-13125": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/184MD.PDF",
+   "sha": "",
+   "size": "378KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Interest Rate on Deposits) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-interest-rates-advances-directions-2025-13117": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/192MD.PDF",
+   "sha": "",
+   "size": "335KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Interest Rates on Advances) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-internal-audit-function-directions-2026-updated-october-1-2026-13631": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/422MD40D63D4AC3564816952B97A16E1AFABD.PDF",
+   "sha": "",
+   "size": "784KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Internal Audit Function) Directions, 2026 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-internal-ombudsman-directions-2026-13272": {
+   "cat": "Consumer Education and Protection",
+   "date": "2026-01-14",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/381MD140120267212A1D4EF8349448E9416EF8F2D19B5.PDF",
+   "sha": "",
+   "size": "284KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Internal Ombudsman) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-kisan-credit-card-kcc-scheme-directions-2026-13523": {
+   "cat": "Financial Inclusion and Development",
+   "date": "2026-06-19",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/403MDB87EB105BA0A40E18A89C5231E301639.PDF",
+   "sha": "",
+   "size": "381KB",
+   "title": "Reserve Bank of India [ Small Finance Banks - Kisan Credit Card (KCC) Scheme ] Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-know-your-customer-directions-2025-updated-november-27-2026-13109": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/200MD.PDF",
+   "sha": "",
+   "size": "743KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Know Your Customer) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-licensing-guidelines-2025-13135": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/175MD.PDF",
+   "sha": "",
+   "size": "661KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Licensing) Guidelines, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-managing-risks-outsourcing-directions-2025-13107": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/202MD.PDF",
+   "sha": "",
+   "size": "413KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-miscellaneous-directions-2025-updated-october-19-2026-13105": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/204MD.PDF",
+   "sha": "",
+   "size": "1.4MB",
+   "title": "Reserve Bank of India (Small Finance Banks – Miscellaneous) Directions, 2025 (Updated as on October 19, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-miscellaneous-supervisory-directions-2026-updated-october-01-2026-13628": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/425MD0436481B095C48CD89101DA2ACCD152E.PDF",
+   "sha": "",
+   "size": "436KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Miscellaneous) Supervisory Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-prudential-norms-capital-adequacy-directions-2025-updated-october-7-2026-13127": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/182MD.PDF",
+   "sha": "",
+   "size": "2MB",
+   "title": "Reserve Bank of India (Small Finance Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (Updated as on October 7, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-prudential-norms-declaration-dividend-directions-2026-13328": {
+   "cat": "Commercial Banking",
+   "date": "2026-03-10",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/391MD10032026DEA2C866625C478D9F4CC695FCA60B68.PDF",
+   "sha": "",
+   "size": "410KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Prudential Norms on Declaration of Dividend) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-resolution-stressed-assets-directions-2025-updated-october-01-2026-13113": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/196MD.PDF",
+   "sha": "",
+   "size": "592KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Resolution of Stressed Assets) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-resource-raising-norms-directions-2025-13126": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/183MD.PDF",
+   "sha": "",
+   "size": "277KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Resource Raising Norms) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-responsible-business-conduct-directions-2025-updated-october-1-2026-13108": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/201MD.PDF",
+   "sha": "",
+   "size": "1.1MB",
+   "title": "Reserve Bank of India (Small Finance Banks – Responsible Business Conduct) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-securitisation-transactions-directions-2025-13118": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/191MD.PDF",
+   "sha": "",
+   "size": "421KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Securitisation Transactions) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-statutory-audit-directions-2026-updated-october-01-2026-13630": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/423MD425FF643D83E4234949863E6681E0BC3.PDF",
+   "sha": "",
+   "size": "2MB",
+   "title": "Reserve Bank of India (Small Finance Banks – Statutory Audit) Directions, 2026 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-supervisory-returns-directions-2026-13629": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/424MD2CF5C97A54FA4C2883108496BBEF2D80.PDF",
+   "sha": "",
+   "size": "836KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Supervisory Returns) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-transfer-and-distribution-credit-risk-directions-2025-updated-october-01-2026-13119": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/190MD.PDF",
+   "sha": "",
+   "size": "519KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Transfer and Distribution of Credit Risk) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-treatment-wilful-defaulters-and-large-defaulters-directions-2025-13112": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/197MD.PDF",
+   "sha": "",
+   "size": "444KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-undertaking-financial-services-directions-2025-updated-october-05-2026-13130": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/179MD.PDF",
+   "sha": "",
+   "size": "297KB",
+   "title": "Reserve Bank of India (Small Finance Banks – Undertaking of Financial Services) Directions, 2025 (Updated as on December 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-small-finance-banks-voluntary-amalgamation-directions-2025-13133": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/177MD.PDF",
+   "sha": "",
+   "size": "292KB",
+   "title": "Reserve Bank of India (Small Finance Banks - Voluntary Amalgamation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-standalone-primary-dealers-directions-2025-updated-march-10-2026-12938": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/366MDF8A3AEF00BF24FFC8FA8F1B096F8E054.PDF",
+   "sha": "",
+   "size": "791KB",
+   "title": "Reserve Bank of India (Standalone Primary Dealers) Directions, 2025 (Updated as on March 10, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-trade-receivables-discounting-system-directions-2026-13526": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-06-23",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/406MD184DBA53FAE148368AD6D3ACF0DB824E.PDF",
+   "sha": "",
+   "size": "249KB",
+   "title": "Reserve Bank of India (Trade Receivables Discounting System) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-universal-banks-licensing-guidelines-2025-updated-december-03-2026-13168": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/143MD.PDF",
+   "sha": "",
+   "size": "558KB",
+   "title": "Reserve Bank of India (Universal Banks – Licensing) Guidelines, 2025 (Updated as on December 03, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-asset-liability-management-directions-2025-13020": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/285MDF435283E73444E45A54EC8764ABCC848.PDF",
+   "sha": "",
+   "size": "720KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Asset Liability Management) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-branch-authorisation-directions-2025-13204": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/271MD5F6E28F2C5AF4B92AE44048FD3C21405.PDF",
+   "sha": "",
+   "size": "451KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-cash-reserve-ratio-and-statutory-liquidity-ratio-directions-2025-updated-november-27-2026-13031": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/274MD3A0AEE03DF1B4F39BB0F0B91BFC73A05.PDF",
+   "sha": "",
+   "size": "764KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-classification-valuation-and-operation-investment-portfolio-directions-2025-updated-september-2-2026-13021": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/284MD47AE1D934ED549E2AEB98E30D3A85A57.PDF",
+   "sha": "",
+   "size": "516KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025 (Updated as on September 2, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-compliance-function-directions-2026-13618": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/435MD3E78BD10EF6B4B0D8E7A686F5515990E.PDF",
+   "sha": "",
+   "size": "802KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Compliance Function) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-concentration-risk-management-directions-2025-updated-october-1-2026-13024": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/281MD5AD018D50ACD4B10AF51DD504AD3DDB3.PDF",
+   "sha": "",
+   "size": "357KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Concentration Risk Management) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-concurrent-audit-directions-2026-13617": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/436MD1749C7AECBD84DA589A814082520A61A.PDF",
+   "sha": "",
+   "size": "771KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Concurrent Audit) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-credit-cards-and-debit-cards-issuance-and-conduct-directions-2025-13027": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/278MD2C704B1C34BF4E1BB8F6B710190D4E6C.PDF",
+   "sha": "",
+   "size": "328KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-credit-facilities-directions-2025-updated-october-1-2026-13028": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/277MDFF00147367D64F02899A3A756CDA9093.PDF",
+   "sha": "",
+   "size": "773KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Credit Facilities) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-credit-information-reporting-directions-2025-updated-july-01-2026-13026": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/279MD3334DC0D4F8F43068FA37F74DED62382.PDF",
+   "sha": "",
+   "size": "878KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Credit Information Reporting) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-credit-risk-management-directions-2025-updated-july-01-2026-13025": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/280MD71ABEC5E655C4CE7816646F849E5CB29.PDF",
+   "sha": "",
+   "size": "437KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Credit Risk Management) Directions, 2025 (Updated as on July 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-cybersecurity-technology-risk-resilience-and-assurance-framework-directions-2026-13616": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/437MDA9AD9C6F79B74CC8ABD98AAB32B1CD7D.PDF",
+   "sha": "",
+   "size": "521KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-digital-banking-channels-authorisation-directions-2025-13034": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/385MDE9EEBCE5D5EA40C5AD9FD122507E94F8.PDF",
+   "sha": "",
+   "size": "262KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-digital-payment-security-controls-directions-2026-13615": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/438MDD999C3E155F8479AA7075B10FAF82870.PDF",
+   "sha": "",
+   "size": "439KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Payment Security Controls) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-financial-statements-presentation-and-disclosures-directions-2025-updated-october-1-2026-13016": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/289MDA4C31A1342334925BEA8860F1C07A2E2.PDF",
+   "sha": "",
+   "size": "738KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-fraud-risk-management-directions-2026-13614": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/439MD31E8DC47A27C4FE6B43005D22E4F6CB7.PDF",
+   "sha": "",
+   "size": "945KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Fraud Risk Management) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-governance-directions-2025-updated-25-2026-13032": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/273MD1E2C8ADF7F3D4881933547E0AAABCFA4.PDF",
+   "sha": "",
+   "size": "425KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025 (Updated as on May 25, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-income-recognition-asset-classification-and-provisioning-directions-2025-updated-october-01-2026-13019": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/286MD85DCC2671BCB41DC8B0714812DAB799A.PDF",
+   "sha": "",
+   "size": "491KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-interest-rate-deposits-directions-2025-updated-october-01-2026-13029": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/276MD926CB0F1D85C4C7981A81F01AAEE0D13.PDF",
+   "sha": "",
+   "size": "343KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Interest Rate on Deposits) Directions, 2025 (Updated as on October 01, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-interest-rates-advances-directions-2025-13022": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/283MDC3CE849D1EE047478359BA164A180EB2.PDF",
+   "sha": "",
+   "size": "242KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Interest Rates on Advances) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-internal-audit-function-directions-2026-13613": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/440MDAD4DA76A732549728DFC3DC643051CA0.PDF",
+   "sha": "",
+   "size": "865KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Internal Audit Function) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-know-your-customer-directions-2025-updated-november-27-2026-13014": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/291MDE108E59AC43D4C13B2D06598B296C877.PDF",
+   "sha": "",
+   "size": "715KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Know Your Customer) Directions, 2025 (Updated as on November 27, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-licensing-scheduling-and-regulatory-classification-guidelines-2026-13772": {
+   "cat": "Commercial Banking",
+   "date": "2026-11-30",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT319FD2C87C4147E488DA7D8B56B8A007A9E.PDF",
+   "sha": "",
+   "size": "223KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-managing-risks-outsourcing-directions-2025-13012": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/293MD6D08F6482DFE4A22AF441AD601136473.PDF",
+   "sha": "",
+   "size": "349KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Managing Risks in Outsourcing) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-miscellaneous-directions-2025-13011": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/294MDA514F8EED7554D9F8B8DC461B55E4956.PDF",
+   "sha": "",
+   "size": "1.4MB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Miscellaneous) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-miscellaneous-supervisory-directions-2026-13610": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/443MD40CA627030B44C78A2B73D3CE3BE4E98.PDF",
+   "sha": "",
+   "size": "440KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Miscellaneous) Supervisory Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-prudential-norms-capital-adequacy-directions-2025-updated-june-16-2026-13030": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/275MD3D20366A706C4C13B4FA21A3DC0451A1.PDF",
+   "sha": "",
+   "size": "891KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Prudential Norms on Capital Adequacy) Directions, 2025 (Updated as on June 16, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-prudential-norms-declaration-dividends-directions-2025-13015": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/290MD616350878BDB425AB674BD8F44CECA6F.PDF",
+   "sha": "",
+   "size": "260KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Prudential Norms on Declaration of Dividends) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-resolution-stressed-assets-directions-2025-updated-october-1-2026-13018": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/287MDF9C64E970EA74C16A6FEAB59052A0F72.PDF",
+   "sha": "",
+   "size": "547KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Resolution of Stressed Assets) Directions, 2025 (Updated as on October 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-responsible-business-conduct-directions-2025-updated-july-1-2026-13013": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/292MD76099C95D4BD4139A4EBCDA2F50BEFA2.PDF",
+   "sha": "",
+   "size": "957KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Responsible Business Conduct) Directions, 2025 (Updated as on July 1, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-statutory-audit-directions-2026-13612": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/441MD53753CC8209F499E84242D70BF5AAB9F.PDF",
+   "sha": "",
+   "size": "894KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Statutory Audit) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-supervisory-returns-directions-2026-13611": {
+   "cat": "",
+   "date": "2026-07-31",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/442MD0BA25C6023EF4C10A10B90D638D6B00D.PDF",
+   "sha": "",
+   "size": "857KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Supervisory Returns) Directions, 2026"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-transfer-and-distribution-credit-risk-directions-2025-13023": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/282MD963601BD314543AD8105FDAFACD3AA91.PDF",
+   "sha": "",
+   "size": "349KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Transfer and Distribution of Credit Risk) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-treatment-wilful-defaulters-and-large-defaulters-directions-2025-13017": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/288MDFF01AB60686C42C3A362F83E87392224.PDF",
+   "sha": "",
+   "size": "460KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-undertaking-financial-services-directions-2025-updated-october-05-2026-13033": {
+   "cat": "Commercial Banking",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/272MD6C9694D129BC4A769CBCD6B206A345B5.PDF",
+   "sha": "",
+   "size": "414KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Undertaking of Financial Services) Directions, 2025 (Updated as on December 07, 2026)"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-urban-co-operative-banks-voluntary-amalgamation-directions-2025-13036": {
+   "cat": "",
+   "date": "2025-11-28",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/270MD0F410014D53F4900814935480D096DDA.PDF",
+   "sha": "",
+   "size": "336KB",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Voluntary Amalgamation) Directions, 2025"
+  },
+  "https://rbi.org.in/notifications/reserve-bank-india-white-label-atm-operators-directions-2026-13762": {
+   "cat": "Payment and Settlement Systems",
+   "date": "2026-11-27",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD4797B5FE2A6E13040789D13068AEBF7A964.PDF",
+   "sha": "",
+   "size": "230KB",
+   "title": "Reserve Bank of India (White Label ATM Operators) Directions, 2026"
+  }
+ },
+ "last_heartbeat": "2027-01-01"
+}
