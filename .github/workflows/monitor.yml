@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -15,10 +16,14 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python monitor.py
+      - name: Create issue alert
+        if: hashFiles('alert.md') != ''
         env:
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          TO_EMAIL: ${{ secrets.TO_EMAIL }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title=$(head -n 1 alert.md)
+          tail -n +2 alert.md > body.md
+          gh issue create --title "$title" --body-file body.md --assignee PaySos1
       - name: Save state
         run: |
           git config user.name "monitor-bot"

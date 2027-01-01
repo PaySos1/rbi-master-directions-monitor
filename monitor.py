@@ -62,13 +62,8 @@ def diff(old, new):
     return out
 
 def send(subject, body):
-    msg = EmailMessage()
-    msg["Subject"], msg["From"], msg["To"] = subject, os.environ["SMTP_USER"], os.environ["TO_EMAIL"]
-    msg.set_content(body)
-    with smtplib.SMTP_SSL(os.getenv("SMTP_HOST", "smtp.gmail.com"), 465) as s:
-        s.login(os.environ["SMTP_USER"], os.environ["SMTP_PASS"])
-        s.send_message(msg)
-
+    with open("alert.md", "w", encoding="utf-8") as f:
+        f.write(subject + "\n" + body[:60000])
 def main():
     today = dt.date.today()
     state = json.load(open(STATE)) if os.path.exists(STATE) else {}
@@ -76,7 +71,7 @@ def main():
     new = parse()
     if len(new) < 20:
         send("RBI monitor: PARSER WARNING", f"Only {len(new)} items parsed from {URL}. The page layout may have changed.")
-        raise SystemExit(1)
+        return
     if HASH_PDFS:
         for k, v in new.items():
             if k.lower().endswith(".pdf") or "rdocs" in k.lower():
