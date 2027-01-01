@@ -16,7 +16,9 @@ def fetch(u):
     return r
 
 def parse():
-    soup = BeautifulSoup(fetch(URL).text, "html.parser")
+    raw = fetch(URL).text
+    open("debug.html", "w", encoding="utf-8").write(raw)
+    soup = BeautifulSoup(raw, "html.parser")
     items, category, date = {}, "", ""
     for tr in soup.find_all("tr"):
         cells = [c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"])]
@@ -70,7 +72,7 @@ def main():
     old = state.get("items", {})
     new = parse()
     if len(new) < 20:
-        send("RBI monitor: PARSER WARNING", f"Only {len(new)} items parsed from {URL}. The page layout may have changed.")
+        send("RBI monitor: PARSER WARNING", f"Only {len(new)} items parsed from {URL}. The page layout may have changed.\n\nPage start:\n" + open("debug.html", encoding="utf-8").read()[:1500])
         return
     if HASH_PDFS:
         for k, v in new.items():
